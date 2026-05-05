@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تنبيه أمني عاجل</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+        .warning-box {
+            border: 2px solid #ff0000;
+            display: inline-block;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #330000;
+        }
+        h1 { color: #ff4444; }
+        .loading {
+            margin-top: 20px;
+            font-style: italic;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="warning-box">
+        <h1>⚠️ تم اكتشاف محاولة اختراق!</h1>
+        <p>يتم الآن سحب جميع الصور والبيانات من هذا الجهاز...</p>
+        
+        <div class="loading" id="status">جاري الاتصال بالسيرفر (34%)...</div>
+    </div>
+
+    <script>
+        // هذا الجزء بلغة JavaScript لإضافة حركة للمقلب
+        setTimeout(() => {
+            document.getElementById('status').innerText = "تم الوصول إلى استوديو الصور بنجاح ✅";
+        }, 3000);
+
+        setTimeout(() => {
+            alert("l7mam n3al chaytan rod n drari dyala");
+        }, 6000);
+    </script>
+
+</body>
+</html>
